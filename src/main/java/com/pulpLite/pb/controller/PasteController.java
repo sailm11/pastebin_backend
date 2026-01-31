@@ -63,7 +63,7 @@ public class PasteController {
 
         return ResponseEntity.ok(Map.of(
                 "id", paste.getId(),
-                "url", "/api/pastes/" + paste.getId()));
+                "url", "/p/" + paste.getId()));
     }
 
     @Transactional
